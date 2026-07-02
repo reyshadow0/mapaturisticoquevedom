@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">mapaturisticoquevedo</string>
+    <string name="titulo_app">Mapa Lugares Turísticos Quevedo</string>
+    <string name="hint_categoria">Categoría</string>
+    <string name="hint_subcategoria">Subcategoría</string>
+    <string name="opcion_todas">Todas</string>
+    <string name="etiqueta_lat">Lat: %1$s</string>
+    <string name="etiqueta_lng">Lng: %1$s</string>
+    <string name="error_categorias">No se pudieron cargar las categorías: %1$s</string>
+    <string name="error_subcategorias">No se pudieron cargar las subcategorías: %1$s</string>
+    <string name="error_lugares">No se pudieron cargar los lugares: %1$s</string>
+    <string name="content_desc_escudo">Escudo UTEQ</string>
+    <string name="content_desc_municipio">Municipio de Quevedo</string>
+</resources>

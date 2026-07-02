@@ -1,0 +1,13 @@
+<!-- Placeholder: reemplazar con el escudo oficial de la UTEQ -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M12,2L3,6v6c0,5 3.8,8.9 9,10c5.2,-1.1 9,-5 9,-10V6L12,2z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,6L7.5,8.2v3.6c0,3 2,5.6 4.5,6.3c2.5,-0.7 4.5,-3.3 4.5,-6.3V8.2L12,6z" />
+</vector>
